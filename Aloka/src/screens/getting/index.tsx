@@ -47,20 +47,22 @@ const GettingScreen = () => {
   const { closeGettingStart } = useContext(AppContext);
 
   const dispatch = useAppDispatch();
+  
   const tutorialData = useAppSelector(
     state => state.globalReducer.tutorialData,
   );
 
   const [firstRender, setFirstRender] = useState<boolean>(false);
+  
   // -------------------------------
   // LOAD API WHEN LANGUAGE CHANGES
   // -------------------------------
   useEffect(() => {
-    if (!lang) return;
+    // if (!lang) return;
     const params = { fq: 'type:onboard', sort: 'order' };
     dispatch(getTutorials(params));
     dispatch(getSettingsOnboarding({ fq: 'type:onboard' }));
-  }, [dispatch, lang]);
+  }, [lang]);
 
   // -------------------------------
   // HANDLE API RESPONSE

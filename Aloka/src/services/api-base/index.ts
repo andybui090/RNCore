@@ -19,6 +19,7 @@ import {
 import i18n from 'i18next';
 
 const createApiClient = (baseURL = Config.BASE_API_URL) => {
+  // console.log('BASE_API_URL: ', baseURL);
   const api = create({
     baseURL,
     headers: {

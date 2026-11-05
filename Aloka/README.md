@@ -9,3 +9,10 @@ npx react-native-bootsplash generate src/assets/images/global/logo_transparent.p
  npx rnvi-update-plist package.json ios/Aloka/Info.plist
 
  npx react-native-asset
+
+
+ Cấu hình hiện tại của bạn:
+- JDK: Temurin 17 ARM64
+- Gradle: 9.4.1
+- AGP: 9.2.1
+- Android Studio: Panda 4 Patch 1
